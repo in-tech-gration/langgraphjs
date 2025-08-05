@@ -1,5 +1,11 @@
 # @langchain/langgraph
 
+## 0.4.3
+
+### Patch Changes
+
+- e8c61bb: feat(langgraph): add dynamic model choice to createReactAgent
+
 ## 0.4.2
 
 ### Patch Changes
